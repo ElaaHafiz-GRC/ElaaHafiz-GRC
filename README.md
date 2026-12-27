@@ -2,9 +2,9 @@
 
 Seven investigations in governance, technology risk and defensive operations. Each starts with a business decision and ends with a reviewable record.
 
-[Interview guide](INTERVIEW.md) · [Downloadable site source](docs/)
+**[Explore the interactive portfolio](https://elaahafiz-grc.github.io/ElaaHafiz-GRC/)** · [Interview guide](INTERVIEW.md) · [Downloadable site source](docs/)
 
-Open docs/index.html after downloading the portfolio. Live links follow the currently published release.
+Open docs/index.html after downloading the portfolio. Public simulations are session-based. The evidence lab uses local lexical ranking with citations and abstention. It does not generate answers.
 
 ## Enterprise risk committee
 

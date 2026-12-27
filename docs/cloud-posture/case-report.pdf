@@ -1,0 +1,69 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /R 3 0 R /B 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 2624 >>
+stream
+0.05 0.13 0.22 rg 0 704 612 88 re f
+0.5 0.95 0.85 rg BT /B 10 Tf 35 763 Td (NORTHSTAR PAPER    /    SYNTHETIC DATA) Tj ET
+1 1 1 rg BT /B 19 Tf 35 726 Td (Cloud posture review) Tj ET
+0.09 0.16 0.24 rg BT /R 9 Tf 35 24 Td (Analyst simulation     /     2026-12-27 UTC     /     Page 1) Tj ET
+0.02 0.37 0.34 rg BT /B 9 Tf 35 677 Td (DATASET) Tj ET
+0.09 0.16 0.24 rg BT /R 10 Tf 35 661 Td (Northstar Paper / Synthetic) Tj ET
+0.02 0.37 0.34 rg BT /B 9 Tf 35 639 Td (REPORT) Tj ET
+0.09 0.16 0.24 rg BT /R 10 Tf 35 623 Td (Cloud posture review) Tj ET
+0.02 0.37 0.34 rg BT /B 9 Tf 35 601 Td (ASSET) Tj ET
+0.09 0.16 0.24 rg BT /R 10 Tf 35 585 Td (billing-store) Tj ET
+0.02 0.37 0.34 rg BT /B 9 Tf 35 563 Td (OWNER) Tj ET
+0.09 0.16 0.24 rg BT /R 10 Tf 35 547 Td (Finance) Tj ET
+0.02 0.37 0.34 rg BT /B 9 Tf 35 525 Td (PATH) Tj ET
+0.09 0.16 0.24 rg BT /R 10 Tf 35 509 Td (AWS / Storage) Tj ET
+0.02 0.37 0.34 rg BT /B 9 Tf 35 487 Td (CONTEXT) Tj ET
+0.09 0.16 0.24 rg BT /R 10 Tf 35 471 Td (Business critical) Tj ET
+0.02 0.37 0.34 rg BT /B 9 Tf 35 449 Td (AS OF) Tj ET
+0.09 0.16 0.24 rg BT /R 10 Tf 35 433 Td (2026-12-31) Tj ET
+0.02 0.37 0.34 rg BT /B 9 Tf 35 411 Td (FAILED CHECKS) Tj ET
+0.09 0.16 0.24 rg BT /R 10 Tf 35 395 Td (7  ->  6 / 26) Tj ET
+0.02 0.37 0.34 rg BT /B 9 Tf 35 373 Td (REMAINING GAPS) Tj ET
+0.09 0.16 0.24 rg BT /R 10 Tf 35 357 Td (Storage encryption, Audit logging, Daily backup, Restore test current, Deletion) Tj ET
+0.09 0.16 0.24 rg BT /R 10 Tf 35 343 Td (protection, Cross-zone redundancy) Tj ET
+0.02 0.37 0.34 rg BT /B 9 Tf 35 321 Td (PORTFOLIO FAILURES) Tj ET
+0.09 0.16 0.24 rg BT /R 10 Tf 35 305 Td (511  ->  510 / 2600) Tj ET
+0.02 0.37 0.34 rg BT /B 9 Tf 35 283 Td (MAINTENANCE) Tj ET
+0.09 0.16 0.24 rg BT /R 10 Tf 35 267 Td (#207 Runtime maintenance / SIM-107 / 5.1 Medium / priority 51 / On track / 25) Tj ET
+0.09 0.16 0.24 rg BT /R 10 Tf 35 253 Td (days / target 2027-01-20 | #107 Runtime maintenance / SIM-007 / 3.1 Low /) Tj ET
+0.09 0.16 0.24 rg BT /R 10 Tf 35 239 Td (priority 35 / Overdue / 121 days / target 2026-10-16 | #6 Outdated storage) Tj ET
+0.09 0.16 0.24 rg BT /R 10 Tf 35 225 Td (component / 8.1 High / priority 0 / Resolved / 333 days / target 2026-05-02) Tj ET
+0.02 0.37 0.34 rg BT /B 9 Tf 35 203 Td (SESSION TRAIL) Tj ET
+0.09 0.16 0.24 rg BT /R 10 Tf 35 187 Td (5 / billing-store / Verified patch #6 | 4 / billing-store / Rescan verified 0) Tj ET
+0.09 0.16 0.24 rg BT /R 10 Tf 35 173 Td (settings | 3 / billing-store / Stage patch #6 | 2 / billing-store / Rescan) Tj ET
+0.09 0.16 0.24 rg BT /R 10 Tf 35 159 Td (verified 1 settings | 1 / billing-store / Stage Public route blocked) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000185 00000 n 
+0000000260 00000 n 
+0000000394 00000 n 
+trailer
+<< /Root 1 0 R /Size 7 >>
+startxref
+3069
+%%EOF

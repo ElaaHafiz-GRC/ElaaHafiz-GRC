@@ -1,0 +1,14 @@
+{
+  "Dataset": "Northstar Paper / Synthetic",
+  "Report": "Cloud posture review",
+  "Asset": "billing-store",
+  "Owner": "Finance",
+  "Path": "AWS / Storage",
+  "Context": "Business critical",
+  "As of": "2026-12-31",
+  "Failed checks": "7 → 6 / 26",
+  "Remaining gaps": "Storage encryption, Audit logging, Daily backup, Restore test current, Deletion protection, Cross-zone redundancy",
+  "Portfolio failures": "511 → 510 / 2600",
+  "Maintenance": "#207 Runtime maintenance / SIM-107 / 5.1 Medium / priority 51 / On track / 25 days / target 2027-01-20 | #107 Runtime maintenance / SIM-007 / 3.1 Low / priority 35 / Overdue / 121 days / target 2026-10-16 | #6 Outdated storage component / 8.1 High / priority 0 / Resolved / 333 days / target 2026-05-02",
+  "Session trail": "5 / billing-store / Verified patch #6 | 4 / billing-store / Rescan verified 0 settings | 3 / billing-store / Stage patch #6 | 2 / billing-store / Rescan verified 1 settings | 1 / billing-store / Stage Public route blocked"
+}
